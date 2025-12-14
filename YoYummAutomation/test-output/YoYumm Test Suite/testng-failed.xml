@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [YoYumm Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="End To End Flow(failed)">
+    <classes>
+      <class name="tests.Flow1_Login_Cuisine_Test">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="endToEndFoodOrderTest"/>
+        </methods>
+      </class> <!-- tests.Flow1_Login_Cuisine_Test -->
+    </classes>
+  </test> <!-- End To End Flow(failed) -->
+</suite> <!-- Failed suite [YoYumm Test Suite] -->

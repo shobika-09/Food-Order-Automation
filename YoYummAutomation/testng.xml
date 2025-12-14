@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="YoYumm Suite">
+    <test name="Login and Add to Cart Test">
+        <classes>
+            <class name="tests.Flow1_Login_Cuisine_Test"/>
+        </classes>
+    </test>
+</suite>
+
